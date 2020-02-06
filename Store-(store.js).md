@@ -6,7 +6,7 @@ Creates a new client side storage object and will create an empty collection if 
 ### Arguments
 Takes 2 arguments:
 1. (required) *name*: _STRING_ - name of our DB we want to use
-2. (required) *callback*: _FUNCTION_ - _our fake DB uses callbacks because in real life you probably would be making AJAX calls
+2. (required) *callback*: _FUNCTION_ - our fake DB uses callbacks because in real life you probably would be making AJAX calls
 
 ### Example: Get the parent of li element
 `
