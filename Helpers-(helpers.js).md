@@ -37,7 +37,7 @@ $on('#click', 'click', () => console.log('Hit'))
 Use `Window.$parent` to return an Object that is the parent (DOM element) of the given tag name.
 
 ### Arguments
-Takes 2 arguments:
+Takes 1 argument:
 1. (required) *element*: _OBJECT_
 
 ### Example: Get the parent of li element
