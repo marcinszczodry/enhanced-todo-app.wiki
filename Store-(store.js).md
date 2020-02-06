@@ -19,7 +19,7 @@ Finds items based on a query given as a JS object.
 ### Arguments
 Takes 2 arguments:
 1. (required) *query*: _OBJECT_ - The query to match against (i.e. {foo: 'bar'})
-2. (required) *callback*: _FUNCTION_ - callback	 The callback to fire when the query has completed running
+2. (required) *callback*: _FUNCTION_ - The callback to fire when the query has completed running
 
 ### Example
 ```
@@ -34,7 +34,7 @@ Will retrieve all data from the collection
 
 ### Arguments
 Takes 1 argument:
-1. (required) *callback*: _FUNCTION_ - callback	 The callback to fire upon retrieving data
+1. (required) *callback*: _FUNCTION_ - The callback to fire upon retrieving data
 
 ### Example
 ```
@@ -48,9 +48,9 @@ Will save the given data to the DB. If no item exists it will create a new item,
 
 ### Arguments
 Takes 3 arguments:
-1. (required) *callback*: _OBJECT_ - updateData	 The data to save back into the DB
-2. (required) *callback*: _FUNCTION_ - callback	 The callback to fire after saving
-3. (optional) *callback*: _NUMBER_ - id	 An optional param to enter an ID of an item to update
+1. (required) *updateData*: _OBJECT_ - The data to save back into the DB
+2. (required) *callback*: _FUNCTION_ - The callback to fire after saving
+3. (optional) *id*: _NUMBER_ - An optional param to enter an ID of an item to update
 
 ### Example
 `
@@ -62,8 +62,8 @@ Will remove an item from the Store based on its ID
 
 ### Arguments
 Takes 2 arguments:
-1. (required) *callback*: _NUMBER_ - id	 The ID of the item you want to remove
-2. (required) *callback*: _FUNCTION_ - callback	 The callback to fire after removing
+1. (required) *id*: _NUMBER_ - The ID of the item you want to remove
+2. (required) *callback*: _FUNCTION_ - The callback to fire after removing
 
 ### Example
 `
@@ -75,7 +75,7 @@ Will drop all storage and start fresh
 
 ### Arguments
 Takes 1 argument:
-1. (required) *callback*: _FUNCTION_ - callback	 The callback to fire after dropping the data
+1. (required) *callback*: _FUNCTION_ - The callback to fire after dropping the data
 
 ### Example
 ```
