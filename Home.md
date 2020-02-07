@@ -1,12 +1,11 @@
-## Dependecies
-The project uses some dependencies that are essential, including the following:
-* todomvc-common,
-* todomvc-app-css.
-
 ## Installation
 To get started you need to first install those packages using the following command:
 
 ``npm install``
+
+The project uses some dependencies that are essential, including the following:
+* todomvc-common,
+* todomvc-app-css.
 
 ## Serving the content
 There are two ways of serving the app:
