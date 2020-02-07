@@ -1,6 +1,6 @@
 Helpers are methods available in the Window object that are shorthand versions of native methods to perform certain tasks easier, such as selecting DOM elements or adding event listeners. Their source can be accessed under js/helpers.js.
 
-## Selecting DOM elements
+## Selecting DOM elements (qs, qsa)
 There are two ways of selecting DOM elements. If you want to retrieve single element, use method `Window.qs`. If you wish to retrieve multiple elements, use `Window.qsa`. Those are shorthands to native `Object.querySelector` and `Object.querySelectorAll` respectively.
 
 ### Arguments
@@ -18,7 +18,7 @@ qs('a'), 'div'
 qsa('a'), '#my-id'
 `
 
-## Adding event listeners
+## Adding event listeners ($on)
 Use `Window.$on` as a shorthand to `Object.addEventListener`, to add an event listener to any element on page.
 
 ### Arguments
@@ -33,7 +33,7 @@ The method takes four arguments:
 $on('#click', 'click', () => console.log('Hit'))
 `
 
-## Find the element's parent with the given tag name
+## Find the element's parent with the given tag name ($parent)
 Use `Window.$parent` to return an Object that is the parent (DOM element) of the given tag name.
 
 ### Arguments
