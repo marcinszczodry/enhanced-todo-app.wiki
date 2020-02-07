@@ -1,3 +1,12 @@
+## App overview
+The app uses MVC design pattern. All of the components are loaded in a hierarchical order, as follows:
+1. [Helpers](https://github.com/marcinszczodry/enhanced-todo-app/wiki/Helpers-(helpers.js))
+2. [Store](https://github.com/marcinszczodry/enhanced-todo-app/wiki/Store-(store.js))
+3. [Model](https://github.com/marcinszczodry/enhanced-todo-app/wiki/Model-(model.js))
+4. [Template](https://github.com/marcinszczodry/enhanced-todo-app/wiki/Template-(template.js))
+5. [View](https://github.com/marcinszczodry/enhanced-todo-app/wiki/View-(view.js))
+6. [Controller](https://github.com/marcinszczodry/enhanced-todo-app/wiki/Controller-(controller.js))
+
 ## Installation
 To get started you need to first install those packages using the following command:
 
