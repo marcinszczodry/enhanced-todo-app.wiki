@@ -8,8 +8,8 @@ Sets up defaults for all the Template methods such as a default template
 window.app.Template = Template;
 `
 
-## Create <li> element for todo item
-Creates an <li> HTML string and returns it for placement in your app.
+## Create `<li>` element for todo item
+Creates an `<li>` HTML string and returns it for placement in your app.
 NOTE: In real life you should be using a templating engine such as Mustache
 or Handlebars, however, this is a vanilla JS example.
 
@@ -18,7 +18,7 @@ Takes 1 argument:
 1. (required) *data*: _OBJECT_ - The object containing keys you want to find in the template to replace.
 
 ### Returns
-1. HTML String of an <li> element __STRING__
+1. HTML String of an `<li>` element __STRING__
 
 ### Example
 ```
