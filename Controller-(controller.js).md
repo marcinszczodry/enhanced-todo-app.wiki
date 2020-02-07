@@ -1,6 +1,6 @@
 Controller component acts a controller between View and Model components.
 
-## Creating Controller
+## Controller
 Takes a model and view and acts as the controller between them
 
 ### Arguments
@@ -13,7 +13,7 @@ Takes 2 arguments:
 this.controller = new app.Controller(this.model, this.view);
 `
 
-## Load and initialize the view
+## setView
 Loads and initialises the view
 
 ### Arguments
@@ -25,7 +25,7 @@ Takes 1 arguments:
 todo.controller.setView(document.location.hash);
 `
 
-## Display all todo items
+## showAll
 An event to fire on load. Will get all items and display them in the todo-list
 
 ### Example
@@ -33,7 +33,7 @@ An event to fire on load. Will get all items and display them in the todo-list
 todo.controller.showAll();
 `
 
-## Display active todo items
+## showActive
 Renders all active tasks
 
 ### Example
@@ -41,7 +41,7 @@ Renders all active tasks
 todo.controller.showActive();
 `
 
-## Display completed todo items
+## showCompleted
 Renders all completed tasks
 
 ### Example
@@ -49,7 +49,7 @@ Renders all completed tasks
 todo.controller.showCompleted();
 `
 
-## Add todo item
+## addItem
 An event to fire whenever you want to add an item. Simply pass in the event
 object and it'll handle the DOM insertion and saving of the new item.
 
@@ -62,7 +62,7 @@ Takes 1 arguments:
 self.addItem(title);
 `
 
-## Edit todo item
+## editItem
 Triggers the item editing mode.
 
 ### Arguments
