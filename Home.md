@@ -29,3 +29,6 @@ Dev dependencies required to test the app.
 * jasmine-core.
 
 You can run the test by serving the `test/SpecRunner.html`. You may write your own tests inside `test/ControllerSpec.js`.
+
+## Performance audit
+https://github.com/marcinszczodry/enhanced-todo-app/blob/master/performance-audit.pdf
